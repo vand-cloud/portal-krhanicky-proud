@@ -39,5 +39,9 @@
     "reason": "sanity CLI toolchain (via next-sanity), build-time only; fix needs major upgrade",
     "until": "2026-12-31"
   },
-  "_comment": "High advisories inside the sanity CLI toolchain (build-time only, never served to visitors). Fix = sanity/next-sanity major upgrade. The gate blocks again after the date."
+  "_comment": "High advisories inside the sanity CLI toolchain (build-time only, never served to visitors). Fix = sanity/next-sanity major upgrade. The gate blocks again after the date.",
+  "tar": {
+    "reason": "sanity CLI toolchain, never part of the running site; patched tar 8 breaks the Sanity CLI and @sanity/cli 8.37.2 still pins tar ^7 (checked 2026-12-03). Simon approved 3. 12. 2026. Remove once Sanity ships a CLI on tar 8.",
+    "until": "2027-03-31"
+  }
 }
